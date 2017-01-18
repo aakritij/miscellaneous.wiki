@@ -60,9 +60,10 @@ Immutable : Actual object after creation can not be changed but reference can be
   In large scale applications, separating thread creation and management from rest of application is known as Executors
 
 3 types are executers in java.util.concurrent package
-1. Executer - execute method - e.execute(r)
-2. ExecuterService - supports callable(advanced runnable which returns future)
-3. ScheduledExecuterService - 
+   
+       1. Executer - execute method - e.execute(r)
+       2. ExecuterService - supports callable(advanced runnable which returns future)
+       3. ScheduledExecuterService - 
 
 Interface Callable<V>
 	Callable is a Functional Interface, which means it shall have exactly one abstract method(call throws Exception).
@@ -74,6 +75,7 @@ Callable returns a result and throws an exception.
 	instances of functional interface can be created by lambda expressions, method references or constructor references
 
 * Callable vs Runnable
-Both are designed for classes whose instances are potentially executed by another thread.
 
-Main difference is Callable returns a result and throws an Exception.
+> Both are designed for classes whose instances are potentially executed by another thread.
+
+> Main difference is Callable returns a result and throws an Exception.
