@@ -31,3 +31,6 @@ Immutable : Actual object after creation can not be changed but reference can be
 > public static YourObject getInstance() {
 >     return InstanceHolder.instance;
 > }
+
+* Final, Finally and Finalize
+[final/finally/finalize](http://stackoverflow.com/questions/7814688/in-java-what-purpose-do-the-keywords-final-finally-and-finalize-fulfil)
