@@ -106,8 +106,8 @@ Callable returns a result and throws an exception.
        [ConcurrentHashMap Docs](https://docs.oracle.com/javase/7/docs/api/java/util/concurrent/ConcurrentHashMap.html)
        * ConcurrentHashMap vs SynchronizedHashMap vs HashMap
 
-              * ConcurrentHashMap : Efficient but not guarantee consistency as it doesn't lock table. No NULL key/values. Fail-safe iterator
-              * SynchronizedMap : Not Efficient as it locks complete HashTable but consistent. allows NULL key/values. Fail-fast iterator
+           * ConcurrentHashMap : Efficient but not guarantee consistency as it doesn't lock table. No NULL key/values. Fail-safe iterator
+           * SynchronizedMap : Not Efficient as it locks complete HashTable but consistent. allows NULL key/values. Fail-fast iterator
 [internal implementation](http://grepcode.com/file/repository.grepcode.com/java/root/jdk/openjdk/8u40-b25/java/util/concurrent/ConcurrentHashMap.java#ConcurrentHashMap.putVal%28java.lang.Object%2Cjava.lang.Object%2Cboolean%29)
 
    * **ConcurrentHashMap Internals**
