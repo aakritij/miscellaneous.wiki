@@ -108,18 +108,18 @@ Callable returns a result and throws an exception.
               * ConcurrentHashMap : Efficient but not guarantee consistency as it doesn't lock table.
               * SynchronizedMap : Not Efficient as it locks complete HashTable but consistent. 
 
-> ╔═══════════════╦═══════════════════╦═══════════════════╦═════════════════════╗
-> ║   Property    ║     HashMap       ║    Hashtable      ║  ConcurrentHashMap  ║
-> ╠═══════════════╬═══════════════════╬═══════════════════╩═════════════════════╣ 
-> ║      Null     ║     allowed       ║              not allowed                ║
-> ║  values/keys  ║                   ║                                         ║
-> ╠═══════════════╬═══════════════════╬═════════════════════════════════════════╣
-> ║Is thread-safe ║       no          ║                  yes                    ║
-> ╠═══════════════╬═══════════════════╬═══════════════════╦═════════════════════╣
-> ║     Lock      ║       not         ║ locks the whole   ║ locks the portion   ║        
-> ║  mechanism    ║    applicable     ║       map         ║                     ║ 
-> ╠═══════════════╬═══════════════════╩═══════════════════╬═════════════════════╣
-> ║   Iterator    ║               fail-fast               ║       fail-safe     ║ 
-> ╚═══════════════╩═══════════════════════════════════════╩═════════════════════╝
+ ╔═══════════════╦═══════════════════╦═══════════════════╦═════════════════════╗
+ ║   Property    ║     HashMap       ║    Hashtable      ║  ConcurrentHashMap  ║
+ ╠═══════════════╬═══════════════════╬═══════════════════╩═════════════════════╣ 
+ ║      Null     ║     allowed       ║              not allowed                ║
+ ║  values/keys  ║                   ║                                         ║
+ ╠═══════════════╬═══════════════════╬═════════════════════════════════════════╣
+ ║Is thread-safe ║       no          ║                  yes                    ║
+ ╠═══════════════╬═══════════════════╬═══════════════════╦═════════════════════╣
+ ║     Lock      ║       not         ║ locks the whole   ║ locks the portion   ║        
+ ║  mechanism    ║    applicable     ║       map         ║                     ║ 
+ ╠═══════════════╬═══════════════════╩═══════════════════╬═════════════════════╣
+ ║   Iterator    ║               fail-fast               ║       fail-safe     ║ 
+ ╚═══════════════╩═══════════════════════════════════════╩═════════════════════╝
 
         
