@@ -111,6 +111,6 @@ Callable returns a result and throws an exception.
 
    **ConcurrentHashMap Internals**
         
-        **Instead of a map wide lock, the collection maintains a list of 16 locks by default, each of which is used to guard (or lock on) a single bucket of the map. This effectively means that 16 threads can modify the collection at a single time (as long as they’re all working on different buckets). Infact there is no operation performed by this collection that locks the entire map.** [Ref](http://stackoverflow.com/questions/11793067/how-does-concurrenthashmap-work-internally)
+   **Instead of a map wide lock, the collection maintains a list of 16 locks by default, each of which is used to guard (or lock on) a single bucket of the map. This effectively means that 16 threads can modify the collection at a single time (as long as they’re all working on different buckets). Infact there is no operation performed by this collection that locks the entire map.** [Ref](http://stackoverflow.com/questions/11793067/how-does-concurrenthashmap-work-internally)
 
         
