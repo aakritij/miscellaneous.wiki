@@ -119,6 +119,6 @@ Callable returns a result and throws an exception.
         
 * LinkedList Vs ArrayList
         
-        * LinkedList : Faster for add/remove - done in O(1) | ArrayList faster for get - done in O(1)
-        * LinkedList not a good choice for large list as it has overhead to store next element's location
+   * LinkedList : Faster for add/remove - done in O(1) | ArrayList faster for get - done in O(1)
+   * LinkedList not a good choice for large list as it has overhead to store next element's location
 [Ref](http://stackoverflow.com/questions/322715/when-to-use-linkedlist-over-arraylist) 
