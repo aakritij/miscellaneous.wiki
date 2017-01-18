@@ -117,3 +117,7 @@ Callable returns a result and throws an exception.
    **[Very well explained here](http://crackingjavainterviews.blogspot.in/2013/04/discuss-internals-of-concurrent-hashmap.html)**
 
         
+* LinkedList Vs ArrayList
+        * LinkedList : Faster for add/remove - done in O(1) | ArrayList faster for get - done in O(1)
+        * LinkedList not a good choice for large list as it has overhead to store next element's location
+[Ref](http://stackoverflow.com/questions/322715/when-to-use-linkedlist-over-arraylist) 
