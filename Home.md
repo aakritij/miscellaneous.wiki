@@ -24,10 +24,10 @@ Immutable : Actual object after creation can not be changed but reference can be
 
 * Initialization on Demand: Thread Safe Singleton
 
-private static class InstanceHolder {
-    private static final YourObject instance = new YourObject();
-}
+> private static class InstanceHolder {
+>     private static final YourObject instance = new YourObject();
+> }
 
-public static YourObject getInstance() {
-    return InstanceHolder.instance;
-}
+> public static YourObject getInstance() {
+>     return InstanceHolder.instance;
+> }
