@@ -109,7 +109,7 @@ Callable returns a result and throws an exception.
               * SynchronizedMap : Not Efficient as it locks complete HashTable but consistent. allows NULL key/values. Fail-fast iterator
 [internal implementation](http://grepcode.com/file/repository.grepcode.com/java/root/jdk/openjdk/8u40-b25/java/util/concurrent/ConcurrentHashMap.java#ConcurrentHashMap.putVal%28java.lang.Object%2Cjava.lang.Object%2Cboolean%29)
 
-
-       
+   **ConcurrentHashMap Internals**
+        **Instead of a map wide lock, the collection maintains a list of 16 locks by default, each of which is used to guard (or lock on) a single bucket of the map. This effectively means that 16 threads can modify the collection at a single time (as long as they’re all working on different buckets). Infact there is no operation performed by this collection that locks the entire map.** [Ref](http://stackoverflow.com/questions/11793067/how-does-concurrenthashmap-work-internally)
 
         
