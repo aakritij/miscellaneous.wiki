@@ -40,3 +40,39 @@ Immutable : Actual object after creation can not be changed but reference can be
 > The try-with-resources statement is a try statement that declares one or more resources. A resource is an object that must be closed after the program is finished with it. The try-with-resources statement ensures that each resource is closed at the end of the statement. Any object that implements java.lang.AutoCloseable, which includes all objects which implement java.io.Closeable, can be used as a resource.
 
 [try-with-resources](http://docs.oracle.com/javase/tutorial/essential/exceptions/tryResourceClose.html)
+
+* Lock interface - 
+	*Biggest advantage of Locks over implicit locks is ability to backout of an attempt to acquire a lock	
+	*Methods :
+	lock(), tryLock(), lockInterruptibly(), tryLock(long time, TimeUnit unit), unlock()
+	*Only one thread can own a lock object at a time
+	*replacement for synchronized methods and statements	
+	*more flexible way to acquire locks(lock-chaining etc) 
+	*provides controlled methodology to acquire/release locks 
+	*non blocking attempt to acquire locks
+	*lock(), unlock(), tryLock(), lockInterruptible() methos
+Condition -
+	*replacement to object monitor methods(wait/notify/notifyAll)
+	*Deadlock can be solved by implimenting Lock and using tryLock method
+
+* Executors
+	*In large scale applications, separating thread creation and management from rest of application is known as Executors
+
+3 types are executers in java.util.concurrent package
+1. Executer - execute method - e.execute(r)
+2. ExecuterService - supports callable(advanced runnable which returns future)
+3. ScheduledExecuterService - 
+
+Interface Callable<V>
+	Callable is a Functional Interface, which means it shall have exactly one abstract method(call throws Exception).
+
+Callable returns a result and throws an exception.
+
+	public @interface FunctionalInterface
+
+	instances of functional interface can be created by lambda expressions, method references or constructor references
+
+* Callable vs Runnable
+Both are designed for classes whose instances are potentially executed by another thread.
+
+Main difference is Callable returns a result and throws an Exception.
