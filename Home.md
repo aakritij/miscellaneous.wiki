@@ -42,21 +42,22 @@ Immutable : Actual object after creation can not be changed but reference can be
 [try-with-resources](http://docs.oracle.com/javase/tutorial/essential/exceptions/tryResourceClose.html)
 
 * Lock interface - 
-	*Biggest advantage of Locks over implicit locks is ability to backout of an attempt to acquire a lock	
-	*Methods :
+1. Biggest advantage of Locks over implicit locks is ability to backout of an attempt to acquire a lock	
+2. Methods :
 	lock(), tryLock(), lockInterruptibly(), tryLock(long time, TimeUnit unit), unlock()
-	*Only one thread can own a lock object at a time
-	*replacement for synchronized methods and statements	
-	*more flexible way to acquire locks(lock-chaining etc) 
-	*provides controlled methodology to acquire/release locks 
-	*non blocking attempt to acquire locks
-	*lock(), unlock(), tryLock(), lockInterruptible() methos
-Condition -
-	*replacement to object monitor methods(wait/notify/notifyAll)
+3. Only one thread can own a lock object at a time
+4. replacement for synchronized methods and statements	
+5. more flexible way to acquire locks(lock-chaining etc) 
+6. provides controlled methodology to acquire/release locks 
+7. non blocking attempt to acquire locks
+8. lock(), unlock(), tryLock(), lockInterruptible() methos
+
+* Condition -
+  replacement to object monitor methods(wait/notify/notifyAll)
 	*Deadlock can be solved by implimenting Lock and using tryLock method
 
 * Executors
-	*In large scale applications, separating thread creation and management from rest of application is known as Executors
+  In large scale applications, separating thread creation and management from rest of application is known as Executors
 
 3 types are executers in java.util.concurrent package
 1. Executer - execute method - e.execute(r)
