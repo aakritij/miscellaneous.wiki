@@ -10,6 +10,7 @@ Immutable : Actual object after creation can not be changed but reference can be
 > final String name = "John";
 > name = "Sam";
 > I will get a compiler error
+
 > Immutable:
 > String name = "John";
 > name = "Sam"; 
