@@ -22,6 +22,13 @@ Immutable : Actual object after creation can not be changed but reference can be
 
 > When an object of a class is serialized, the class name and serial version UID are written to the stream of bytes. When it's deserialized, the JVM checks if the serial version UID read from the stream of bytes is the same as the one of the local class. If they're not, it doesn't even try to deserialize the object, because it knows the classes are incompatible.
 
+* Static and Transient in Serialization
+
+      * Static and Transient both are ignored while serialization but they have different meaning
+      * Static variables value can be stored while serializing if the same is provided while initialization.
+      * If variable is defined as Static and Transient both, than static modifier will govern the behavior of variable and not Transient.
+      [Ref](http://javabeginnerstutorial.com/core-java-tutorial/transient-vs-static-variable-java/)
+
 * Initialization on Demand: Thread Safe Singleton
 
 > private static class InstanceHolder {
@@ -86,4 +93,7 @@ Callable returns a result and throws an exception.
        * A hash table supporting full concurrency of retrievals and adjustable expected concurrency for updates. 
        * The allowed concurrency among update operations is guided by the optional concurrencyLevel constructor argument (default 16), which is used as a hint for internal sizing.
 
-[ConcurrentHashMap Docs](https://docs.oracle.com/javase/7/docs/api/java/util/concurrent/ConcurrentHashMap.html)
+       [ConcurrentHashMap Docs](https://docs.oracle.com/javase/7/docs/api/java/util/concurrent/ConcurrentHashMap.html)
+       * ConcurrentHashMap vs SynchronizedHashMap vs HashMap
+
+        
