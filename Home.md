@@ -79,3 +79,11 @@ Callable returns a result and throws an exception.
 > Both are designed for classes whose instances are potentially executed by another thread.
 
 > Main difference is Callable returns a result and throws an Exception.
+
+* ConcurrentHashMap
+
+       * ThreadSafe HashMap which allows multiple reads and write without blocking.
+       * A hash table supporting full concurrency of retrievals and adjustable expected concurrency for updates. 
+       * The allowed concurrency among update operations is guided by the optional concurrencyLevel constructor argument (default 16), which is used as a hint for internal sizing.
+
+[ConcurrentHashMap Docs](https://docs.oracle.com/javase/7/docs/api/java/util/concurrent/ConcurrentHashMap.html)
