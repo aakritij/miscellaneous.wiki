@@ -36,7 +36,6 @@ Immutable : Actual object after creation can not be changed but reference can be
       * Case 2 - Child implements Serializable but Parent not
       Possible. As Object class in java doesn't implement Serializable. 
       RULE : Parent should have no-arg constructor that will be called during deserialization and default value if given will be assigned.
-
 [Ref](http://learnfromexamples.com/java-serialization-with-inheritance/)
 
 * Initialization on Demand: Thread Safe Singleton
