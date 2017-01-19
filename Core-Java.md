@@ -4,6 +4,9 @@ Here is my studies ..ye ye ye!!
 ****Core Java****
 * Final vs Immutable
   * Final : Reference can't be changed. 
+    * Final Variable - Can be initialized only once. Reference can not be changed.
+    * Final Methods - Can not be overriden
+    * Final Class - Can not be subclassed 
   * Immutable : Actual object after creation can not be changed but reference can be changed.
 
 > ex : 
