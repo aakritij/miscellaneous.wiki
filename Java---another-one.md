@@ -6,7 +6,7 @@
      * Good with linkedlist and set
      * but very dangerous for type casting
 
-**String vs StringBuffer vs StringBuilder
+**String vs StringBuffer vs StringBuilder**
                
 |            |   String    |    StringBuffer   |    StringBuilder   |
 | ---------- | ----------  |  ---------------- | ------------------ |       
