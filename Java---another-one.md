@@ -5,3 +5,11 @@
      * Can remove values while iterating
      * Good with linkedlist and set
      * but very dangerous for type casting
+
+**String vs StringBuffer vs StringBuilder
+               
+               String        StringBuffer        StringBuilder
+mutable          No              Yes                 Yes
+ThreadSafe       Yes             Yes                 No      
+Storage      String Pool         Heap               Heap 
+Performance     Fast          Very Slow             Fast
