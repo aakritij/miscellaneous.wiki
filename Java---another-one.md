@@ -8,8 +8,9 @@
 
 **String vs StringBuffer vs StringBuilder
                
-               String        StringBuffer        StringBuilder
-mutable          No              Yes                 Yes
-ThreadSafe       Yes             Yes                 No      
-Storage      String Pool         Heap               Heap 
-Performance     Fast          Very Slow             Fast
+|            |   String    |    StringBuffer   |    StringBuilder   |
+| ---------- | ----------  |  ---------------- | ------------------ |       
+|mutable     |     No      |        Yes        |         Yes        |
+|ThreadSafe  |     Yes     |        Yes        |         No         |
+|Storage     | String Pool |        Heap       |        Heap        |
+|Performance |    Fast     |     Very Slow     |        Fast        |
