@@ -14,4 +14,5 @@
 
 *LinkedHashMap* 
  * LinkedList and Map based implementation
- * Sorted based on insertion order of keys
+ * Sorted based on insertion order or last access order, uses a special constructor with arg boolean accessOrder,
+true for access order, false for insertion order 
